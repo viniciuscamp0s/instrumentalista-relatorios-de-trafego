@@ -1,0 +1,12 @@
+*{{nome}}* | {{janela}}
+
+*Vendas e retorno*
+Gasto: {{gasto}} · Vendas: {{vendas}} ({{taxaVenda}})
+Custo por venda: {{custoVenda}}
+Receita ganha: {{receitaCRM}} · Retorno sobre mídia: {{retornoTexto}}
+
+*Por origem*
+{{porOrigem}}
+
+*Por campanha*
+{{porCampanha}}

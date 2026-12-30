@@ -1,0 +1,23 @@
+*{{nome}}* | {{janela}}
+
+*Resumo executivo*
+{{executivo}}
+
+*Desempenho por canal e campanha*
+{{tabela}}
+
+*Evolução por semana*
+{{semanas}}
+
+*Criativos vencedores*
+{{vencedores}}
+
+*O que aprendemos*
+{{aprendizado}}
+Referência: {{janelaAnterior}}
+{{mudancas}}
+Impressões: {{impressoes}} · Cliques: {{cliques}}
+Taxa de clique: {{ctr}} · Custo por clique: {{cpc}}
+
+*Recomendações*
+{{recomendacoes}}

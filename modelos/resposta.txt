@@ -1,0 +1,5 @@
+*{{nome}}* | {{janela}}
+
+*Primeira resposta*
+{{faixasTexto}}
+Tempo médio de resposta: {{tempoMedio}}

@@ -1,0 +1,32 @@
+*{{nome}}* | {{janela}}
+
+*Funil comercial*
+{{fluxo}}
+
+*Onde trava*
+{{trava}}
+
+*Qualificação*
+Leads: {{negocios}} · Qualificados: {{qualificados}} ({{taxaQualificacao}})
+Custo por qualificado: {{custoQualificado}}
+
+*Vendas e retorno*
+Gasto: {{gasto}} · Vendas: {{vendas}} ({{taxaVenda}})
+Custo por venda: {{custoVenda}}
+Receita ganha: {{receitaCRM}} · Retorno sobre mídia: {{retornoTexto}}
+
+*Por origem*
+{{porOrigem}}
+
+*Por campanha*
+{{porCampanha}}
+
+*Primeira resposta*
+{{faixasTexto}}
+Tempo médio de resposta: {{tempoMedio}}
+
+*Perdas por motivo*
+{{motivosTexto}}
+
+*Ações*
+{{acoes}}

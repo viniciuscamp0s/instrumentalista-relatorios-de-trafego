@@ -1,0 +1,9 @@
+publicar.local.json
+node_modules/
+.env
+*.tmp
+.claude/
+__pycache__/
+.planos/
+config.local.json
+dados-locais/

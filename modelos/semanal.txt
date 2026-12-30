@@ -1,0 +1,20 @@
+*{{nome}}* | {{janela}}
+
+*Semana em números*
+{{tipo}}: {{total}} (antes: {{totalAnterior}})
+Gasto: {{gasto}} · Custo por resultado: {{custo}}
+Comparação com {{janelaAnterior}}
+{{mudancas}}
+{{analise}}
+
+*Ranking de campanhas por custo*
+{{ranking}}
+
+*Até 3 melhores anúncios*
+{{vencedores}}
+
+*O que piorou*
+{{piorou}}
+
+*O que fazer nesta semana*
+{{acao}}

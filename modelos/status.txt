@@ -1,0 +1,2 @@
+*{{classe}}* · {{nome}}
+{{janela7}}: {{resultadoTexto}} · Gasto {{gasto}} · Custo {{custo}}

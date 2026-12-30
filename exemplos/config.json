@@ -1,0 +1,42 @@
+{
+  "contas": {
+    "loja": {
+      "nome": "Loja exemplo",
+      "resultado": "cadastro",
+      "fuso": "America/Sao_Paulo",
+      "moeda": "BRL",
+      "excelenteAte": 5,
+      "regularAte": 9,
+      "saldo": 18,
+      "prePago": true,
+      "status": 1,
+      "limiteDias": 3,
+      "fonte": {
+        "tipo": "csv",
+        "arquivo": "exemplos/midia.csv"
+      },
+      "crm": {
+        "tipo": "json",
+        "arquivo": "exemplos/negocios.json"
+      },
+      "amostraMinima": 3,
+      "variacaoMinima": 0.1,
+      "etapas": [
+        "Entrada",
+        "Avaliação",
+        "Proposta"
+      ]
+    },
+    "vitrine": {
+      "nome": "Loja por pedido exemplo",
+      "resultado": "compra",
+      "fuso": "UTC",
+      "excelenteAte": 12,
+      "regularAte": 19,
+      "fonte": {
+        "tipo": "csv",
+        "arquivo": "exemplos/entrega.csv"
+      }
+    }
+  }
+}

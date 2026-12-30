@@ -1,0 +1,4 @@
+*{{nome}}* | {{janela}}
+
+*Perdas por motivo*
+{{motivosTexto}}

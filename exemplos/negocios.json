@@ -1,0 +1,630 @@
+[
+  {
+    "dia": "2024-01-01",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 110,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-01-02",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 112,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-01-03",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 114,
+    "respostaMin": 12,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-01-04",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 116,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-01-05",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 118,
+    "respostaMin": 83,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-01-06",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 120,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-01-07",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 122,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-01-08",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 124,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-01-09",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 126,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-01-10",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 128,
+    "respostaMin": 12,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-01-11",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 130,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-01-12",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 132,
+    "respostaMin": 83,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-01-13",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 134,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-01-14",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 136,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-01-15",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 138,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-01-16",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 140,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-01-17",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 142,
+    "respostaMin": 12,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-01-18",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 144,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-01-19",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 146,
+    "respostaMin": 83,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-01-20",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 148,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-01-21",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 150,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-01-22",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 152,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-01-23",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "aberto",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 154,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-01-24",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 156,
+    "respostaMin": 12,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-01-25",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 158,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-01-26",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 160,
+    "respostaMin": 83,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-01-27",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 162,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-01-28",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 164,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-01-29",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 166,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-01-30",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 168,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-01-31",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 170,
+    "respostaMin": 12,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-02-01",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 172,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-02-02",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 174,
+    "respostaMin": 83,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-02-03",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 176,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-02-04",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 178,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-02-05",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 180,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-02-06",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 182,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-02-07",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 184,
+    "respostaMin": 12,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-02-08",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 186,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-02-09",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 188,
+    "respostaMin": 83,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-02-10",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "aberto",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 190,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-02-11",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 192,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-02-12",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 194,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-02-13",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 196,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-02-14",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 198,
+    "respostaMin": 12,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-02-15",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 200,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-02-16",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 202,
+    "respostaMin": 83,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-02-17",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 204,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-02-18",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 206,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-02-19",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 208,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-02-20",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "aberto",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 210,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-02-21",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 212,
+    "respostaMin": 12,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-02-22",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 214,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-02-23",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "perdido",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 216,
+    "respostaMin": 83,
+    "motivo": "Prazo"
+  },
+  {
+    "dia": "2024-02-24",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 218,
+    "respostaMin": null
+  },
+  {
+    "dia": "2024-02-25",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 220,
+    "respostaMin": 2
+  },
+  {
+    "dia": "2024-02-26",
+    "origem": "Meta",
+    "campanha": "Retorno",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 222,
+    "respostaMin": 3
+  },
+  {
+    "dia": "2024-02-27",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "aberto",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 224,
+    "respostaMin": 5
+  },
+  {
+    "dia": "2024-02-28",
+    "origem": "Google",
+    "campanha": "Pesquisa",
+    "status": "perdido",
+    "etapa": "Avaliação",
+    "qualificado": true,
+    "valor": 226,
+    "respostaMin": 12,
+    "motivo": "Orçamento"
+  },
+  {
+    "dia": "2024-02-29",
+    "origem": "Google",
+    "campanha": "Oferta",
+    "status": "ganho",
+    "etapa": "Proposta",
+    "qualificado": true,
+    "valor": 228,
+    "respostaMin": 60
+  },
+  {
+    "dia": "2024-03-01",
+    "origem": "Meta",
+    "campanha": "Descoberta",
+    "status": "perdido",
+    "etapa": "Entrada",
+    "qualificado": false,
+    "valor": 230,
+    "respostaMin": 83,
+    "motivo": "Orçamento"
+  }
+]

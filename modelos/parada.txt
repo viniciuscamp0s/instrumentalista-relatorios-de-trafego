@@ -1,0 +1,8 @@
+*Veiculação | {{nome}}*
+Ontem ({{fim}}): {{ontem}}
+Hoje até agora ({{dataHoje}}): {{hoje}}
+Gasto de {{janela7}}: {{gasto7}}
+
+{{situacao}}
+{{listaParadas}}
+{{passo}}

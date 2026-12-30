@@ -1,0 +1,8 @@
+*Saldo | {{nome}}* | {{fim}}
+Disponível: {{saldo}}
+{{duracao}}
+{{recarga}}
+Gasto de {{janela7}}: {{gasto7}}
+
+{{avisoSaldo}}
+{{passo}}

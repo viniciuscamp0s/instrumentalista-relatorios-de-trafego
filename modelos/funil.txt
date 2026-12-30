@@ -1,0 +1,13 @@
+*{{nome}}* | {{janela}}
+
+*Funil comercial*
+{{fluxo}}
+
+*Onde trava*
+{{trava}}
+
+*Por origem*
+{{porOrigem}}
+
+*Por campanha*
+{{porCampanha}}

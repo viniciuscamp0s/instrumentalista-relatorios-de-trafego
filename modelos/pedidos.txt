@@ -1,0 +1,12 @@
+*{{nome}}* | {{janela}}
+
+*Pedidos e receita*
+{{resultadoTexto}} · Receita: {{receita}}
+Gasto: {{gasto}} · Ticket médio: {{ticket}}
+Custo por pedido: {{custo}} · Retorno sobre mídia: {{roas}}
+
+*Por canal*
+{{entrega}}
+
+*Próximo passo*
+{{acao}}

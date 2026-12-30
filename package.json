@@ -1,0 +1,9 @@
+{
+  "name": "instrumentalista-relatorios-de-trafego",
+  "version": "1.0.0",
+  "description": "Relatórios de mídia e funil comercial em português",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test", "galeria": "node ferramentas/galeria.mjs" }
+}

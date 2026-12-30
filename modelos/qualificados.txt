@@ -1,0 +1,11 @@
+*{{nome}}* | {{janela}}
+
+*Qualificação*
+Leads: {{negocios}} · Qualificados: {{qualificados}} ({{taxaQualificacao}})
+Custo por qualificado: {{custoQualificado}}
+
+*Por origem*
+{{porOrigem}}
+
+*Por campanha*
+{{porCampanha}}
